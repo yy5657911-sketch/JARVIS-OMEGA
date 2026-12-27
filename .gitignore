@@ -1,0 +1,11 @@
+# Allow only reviewed source, docs and manifests by default
+*
+!/.gitignore
+!/*.md
+!/LICENSE
+!/requirements-*.txt
+!/gesture*.py
+!/jarvis_omega/
+!/jarvis_omega/*.py
+!/tests/
+!/tests/*.py

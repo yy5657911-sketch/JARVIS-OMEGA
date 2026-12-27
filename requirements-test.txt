@@ -1,0 +1,3 @@
+# CPython 3.12, Windows x64 only. See DEPENDENCIES.md.
+numpy==2.5.5 --hash=sha256:919eb420662b0b4ba34889df503f3d5329775b0c1d5f7e5f5af4fba8315b1e30
+opencv-contrib-python==4.13.0.92 --hash=sha256:cb694dcf76bb2c8d7fa573fc1a99339e8b6640194d7778381e74cc3445369e45

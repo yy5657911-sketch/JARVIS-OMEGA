@@ -1,0 +1,2 @@
+# Offline OpenCV tests only. Live MediaPipe tracking suspended. See DEPENDENCIES.md.
+-r requirements-test.txt
